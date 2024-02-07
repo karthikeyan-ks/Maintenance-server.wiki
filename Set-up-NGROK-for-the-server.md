@@ -69,11 +69,8 @@ Create a systemd service file for Ngrok. For example, create a file named `/etc/
 Description=ngrok HTTP Tunnel
 
 [Service]
-ExecStart=ngrok http --domain=bengal-nearby-daily.ngrok-free.app 80
-Restart=always
-User=your_username
-Group=your_group
-WorkingDirectory=/path/to/ngrok
+ExecStart=ngrok http --authtoken yourauthtoken --domain=yourdomain 80
+WorkingDirectory=/usr/local/bin
 
 [Install]
 WantedBy=multi-user.target
