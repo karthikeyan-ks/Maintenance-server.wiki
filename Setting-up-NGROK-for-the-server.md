@@ -1,4 +1,4 @@
-# Setting up Ngrok for the server
+# Setting up NGROK for the server
 
 ### 1. Sign Up on Ngrok.com
 
