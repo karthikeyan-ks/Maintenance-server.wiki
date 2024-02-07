@@ -10,4 +10,4 @@ Welcome to the Maintenance-server wiki!
 
 - [Set up Docker container for Redis](https://github.com/karthikeyan-ks/Maintenance-server/wiki/Setting-up-Docker-container-for-Redis)
 
-- [Set up NGROK for the server](https://github.com/karthikeyan-ks/Maintenance-server/wiki/Set-up-NGROK-for-the-server)1
+- [Set up NGROK for the server](https://github.com/karthikeyan-ks/Maintenance-server/wiki/Set-up-NGROK-for-the-server)
