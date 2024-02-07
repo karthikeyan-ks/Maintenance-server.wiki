@@ -64,6 +64,22 @@ ngrok http --domain=your-ngrok-subdomain 80
 ### 7. Run Ngrok on Boot (Optional)
 
 Create a systemd service file for Ngrok. For example, create a file named `/etc/systemd/system/ngrokrun.service` with the provided content. Replace placeholders with actual paths and user/group information.
+```systemd
+[Unit]
+Description=ngrok HTTP Tunnel
+
+[Service]
+ExecStart=ngrok http --domain=bengal-nearby-daily.ngrok-free.app 80
+Restart=always
+User=your_username
+Group=your_group
+WorkingDirectory=/path/to/ngrok
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Enable and start the service
 
 ```bash
 sudo systemctl enable ngrokrun
