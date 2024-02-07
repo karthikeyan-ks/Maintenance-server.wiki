@@ -81,7 +81,7 @@ For a safer MySQL installation, it's recommended to use the `mysql_secure_instal
 2. Change the root password by running the following command. Use single quotes for passwords:
 
     ```sql
-    ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '<Password That Satisfies Password Policy to be Set in Step 5>';
+    ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '<Password That Satisfies Password Policy to be Set in step 4>';
     ```
 
     After setting the password, you should see the output:
